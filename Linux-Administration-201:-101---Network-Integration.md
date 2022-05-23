@@ -1,4 +1,3 @@
-Welcome to the Nice-Challenge---Linux-Admin-201-101- wiki!
 ![image](https://user-images.githubusercontent.com/94591811/169724507-0f9bf6a4-b87d-4f59-b2b9-06dcdabd9888.png)
 ![image](https://user-images.githubusercontent.com/94591811/169724532-9b7b6168-e4ec-4fdc-9482-ec843b70b239.png)
 ![image](https://user-images.githubusercontent.com/94591811/169724559-222e07fe-7880-443e-b716-ac6616691893.png)
