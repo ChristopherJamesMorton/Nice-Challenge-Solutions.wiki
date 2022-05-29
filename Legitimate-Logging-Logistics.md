@@ -34,10 +34,16 @@
 ![image](https://user-images.githubusercontent.com/94591811/170883539-4e2353be-eb23-4dfe-a5a3-a87a89864e7d.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883546-67cb00eb-fb9c-433c-806b-c3c2eda4c549.png)
 
-<p>We place the IP of the Syslog server into our Eventlog Inspector settings under settings->syslog (You can test to see if it is successful.)</p>
+<p>We place the IP of the Syslog server into our Eventlog Inspector settings under settings->syslog (You can test to see if it is successful). We also set the codepage to UTF8</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
+![image](https://user-images.githubusercontent.com/94591811/170885947-f005d9ca-cce0-4db5-8dc4-7e50afbc0e42.png)
+
+Under Setting->Syslog, we need to go to forwarding and change the setting to forward all system events to the Syslog server.
+
+![image](https://user-images.githubusercontent.com/94591811/170886002-d2ed16ae-6b09-415d-9f25-22aa356aa50f.png)
+
 
 <p>By default Event Inspector will be set to start manually from Services so you will want to change that to automatic.</p>
 
