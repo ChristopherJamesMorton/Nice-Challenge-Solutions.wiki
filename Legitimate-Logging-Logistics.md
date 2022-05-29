@@ -57,7 +57,7 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 ![image](https://user-images.githubusercontent.com/94591811/170885599-ac72927e-58f0-4b7a-aa88-77954bab7014.png)
 
-<p>At this point, if you have done everything correctly, you should see the checks for AD being succesful</p>
+<p>At this point, if you have done everything correctly, you should see the checks for AD being successful.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170887760-771ee103-8710-4415-8656-35eefef7f4cc.png)
 
