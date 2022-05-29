@@ -98,9 +98,9 @@ Restart the syslog service:<br />
 
 <h4>Database</h4>
 
-<p>The database server already had the Event Inspector on the desktop, so we just need to run the wizard as we did before and use the exact same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically.</p>
+<p>The database server already had the Event Inspector on the desktop, so we need to run the wizard as before and use the same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically.</p>
 
-<p>Set the remote server to our Syslog Watcher on domain controller.</p>
+<p>Set the remote server to our Syslog Watcher on the domain controller.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170890776-6584ed38-1690-4af4-a120-fb7c94a60ca3.png)
 
@@ -112,15 +112,30 @@ Restart the syslog service:<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/170890792-7d140b12-b979-4ebb-82fa-cc3b21cfc974.png)
 
+<p>You should now see the green status for Database.</p>
 
+![image](https://user-images.githubusercontent.com/94591811/170891002-60d56040-bb9a-49ab-9a70-aaca0be3375b.png)
 
+<h4>Prod-Joomla</h4>
 
+<p>Log into the Prod-Joomla.</p>
 
+We will need to modify the rsyslog.conf as root and restart the rsyslog service.
 
+Log in as root:<br />
+`sudo -i`
 
+Add our Syslog Watch server to our configuration:<br />
+`echo '*.* @172.16.30.55:514' >> /etc/rsyslog.conf`
 
+Restart the syslog service:<br />
+`systemctl restart rsyslog`
 
+![image](https://user-images.githubusercontent.com/94591811/170891130-37a3dc01-c0b0-4b7d-8757-c9ea7e4b2ab3.png)
 
+<p>Tada! You did it. All checks should be complete.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170891182-dca5d997-b673-41fe-aca4-0b9fd100e331.png)
 
 
 
