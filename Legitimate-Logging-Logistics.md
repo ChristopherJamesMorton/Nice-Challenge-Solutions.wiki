@@ -61,3 +61,18 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 ![image](https://user-images.githubusercontent.com/94591811/170887760-771ee103-8710-4415-8656-35eefef7f4cc.png)
 
+<h4>Firewall</h4>
+
+<p>From the domain controller use your browser to navigate to https://172.16.10.250, and use the username "admin" and the password provided. You will need to accept the security warning and click Continue to this website.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170889060-6dedac28-6e27-4472-9297-069b4679e8cc.png)
+
+<p>Navigate to Status > System Logs > Settings and enable remote logging at the bottom of the page. Put in the IP address of the Syslog Watcher:PORT (172.16.30.55:514). Check the check mark boxes for System Events and Firewall events and click Save at the bottom of the page.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170889209-d883526c-5cae-4336-b123-50eb18178361.png)
+
+
+
+
+
+
