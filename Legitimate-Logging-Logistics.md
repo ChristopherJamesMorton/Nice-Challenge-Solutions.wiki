@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/94591811/170880975-7b1d6e2c-8d97-4b28-85f0-613b0593f41a.png)
 ![image](https://user-images.githubusercontent.com/94591811/170880995-27c2531b-bfe4-4933-a4e8-23ce74706b69.png)
 
-<p>We are told to build a centralized log server to make monitoring our network more manageable. The best way to do this would be to set up a log server on Domain-Controller and forward logs to it from all machines hosting critical services. We have 'Syslog Watcher' and 'Eventlog Inspector' on our desktop on Domain-Controller. Syslog Watch needs to create folders and files on our desktop of Domain-Controller that are named after the source IP and be in CSV format. We are also asked to set the server IP address to its full IP address and not to its localhost alias (likely to move away from DNS dependency). We are also asked to set up log events that are 'Info' and higher from the Windows machines. We are only to request 'System' and 'Firewall' event logs for the firewall.</p>
+<p>We are told to build a centralized log server to make monitoring our network more manageable. The best way to do this would be to set up a log server on Domain-Controller and forward logs from all machines hosting critical services. We have 'Syslog Watcher' and 'Eventlog Inspector' on our Desktop on Domain-Controller. Syslog Watch needs to create folders and files on our Desktop of Domain-Controller named after the source IP and in CSV format. We are also asked to set the server IP address to its full IP address and not to its localhost alias (likely to move away from DNS dependency). We are also asked to set up log events that are 'Info' and higher from the Windows machines. We are only to request 'System' and 'Firewall' event logs for the firewall.</p>
 
 <ol>
 <li>Logs Being Forwarded from Prod-Joomla</li>
@@ -12,10 +12,10 @@
 </ol>
 
 <h3>Installing the software</h3>
-<p>Step one is installing both the Syslog Watcher and Eventlog Inspector. You can log into Domain-Controller and run the installers provided on the desktop.</p>
+<p>Step one is installing the Syslog Watcher and Eventlog Inspector. You can log into Domain-Controller and run the installers provided on the Desktop.</p>
 
 <h4>Syslog Watcher</h4>
-<p>You can keep on the default settings for the wizard but please note that we are installing both the Syslog Manager and the Syslog Server. We will also need to include the firewall rule exclusions. Both of these options are already selected by default.</p>
+<p>You can keep on the default settings for the wizard, but please note that we are installing both the Syslog Manager and the Syslog Server. We will also need to include the firewall rule exclusions. Both of these options are already selected by default.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170882963-e2e83430-a093-42d0-addd-e9f1a9c9c1d4.png)
 ![image](https://user-images.githubusercontent.com/94591811/170882973-91453530-faa0-437f-8db8-23b99fd71f77.png)
@@ -24,13 +24,22 @@
 
 ![image](https://user-images.githubusercontent.com/94591811/170885087-904dbf1a-8b3a-46d8-95c5-697dfd04472b.png)
 
-<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename. We also set the UTF8 setting here.</p>
+<p>To set the automation, we need to configure the 'Export to files' and '--Destination' settings.</p>
 
-![image](https://user-images.githubusercontent.com/94591811/170886745-f4316e36-3b8e-4b79-ac07-17f14282ba3c.png)
+Select "Export only Syslog messages that match: Criteria..." and click the Criteria button.</p>
 
+![image](https://user-images.githubusercontent.com/94591811/170887509-9b9eb3e3-1d1b-4c4b-b4d6-cdc11be27fd1.png)
+
+<p>In the Filter Criteria popup, deselect Debug logs as we only want Info and above.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170887544-6bc0b327-cc2d-4c52-807c-7607b716a4df.png)
+
+<p>Under "Export to files," go to "--Destination". Here we need to set the Destination folder to the Desktop and the subfolder and filename to use %SOURCE_IP%. We also need to make sure the encoding is UTF-8.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170887685-f34494c9-14e3-4d1a-a885-afc1b58fbeed.png)
 
 <h4>Eventlog Inspector</h4>
-<p>There are no options during the wizard but you will need to configure the Syslog IP address after you install. You can get the IP address of the Syslog Watcher by going to Settings->Networking->Show local interfaces.</p>
+<p>There are no options during the wizard, but you will need to configure the Syslog IP address after installing. You can get the IP address of the Syslog Watcher by going to Settings->Networking->Show local interfaces.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170883539-4e2353be-eb23-4dfe-a5a3-a87a89864e7d.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883546-67cb00eb-fb9c-433c-806b-c3c2eda4c549.png)
@@ -40,12 +49,15 @@
 ![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
 
-Under Setting->Syslog, we need to go to forwarding and change the setting to forward all system events to the Syslog server.
+Under Settings->Syslog, we need to go forward and change the setting to forward all system events to the Syslog server.
 
 ![image](https://user-images.githubusercontent.com/94591811/170886002-d2ed16ae-6b09-415d-9f25-22aa356aa50f.png)
 
-
-<p>By default Event Inspector will be set to start manually from Services so you will want to change that to automatic.</p>
+<p>By default, Event Inspector will be set to start manually from Services, so you will want to change that automatic.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170885599-ac72927e-58f0-4b7a-aa88-77954bab7014.png)
+
+<p>At this point, if you have done everything correctly, you should see the checks for AD being succesful</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170887760-771ee103-8710-4415-8656-35eefef7f4cc.png)
 
