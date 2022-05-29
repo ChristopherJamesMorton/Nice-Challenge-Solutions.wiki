@@ -20,10 +20,13 @@
 ![image](https://user-images.githubusercontent.com/94591811/170882963-e2e83430-a093-42d0-addd-e9f1a9c9c1d4.png)
 ![image](https://user-images.githubusercontent.com/94591811/170882973-91453530-faa0-437f-8db8-23b99fd71f77.png)
 
-<p>Next we need to uncheck debug logs and save our settings using the green check box on the far right.</p>
+<p>We need to uncheck debug logs and save our settings using the green check box on the far right.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170885087-904dbf1a-8b3a-46d8-95c5-697dfd04472b.png)
 
+<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170885355-f799d6e2-f6e6-45c2-a65c-7f56a83565cd.png)
 
 <h4>Eventlog Inspector</h4>
 <p>There are no options during the wizard but you will need to configure the Syslog IP address after you install. You can get the IP address of the Syslog Watcher by going to Settings->Networking->Show local interfaces.</p>
