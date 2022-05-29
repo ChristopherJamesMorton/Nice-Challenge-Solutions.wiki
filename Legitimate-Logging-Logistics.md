@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/94591811/170885087-904dbf1a-8b3a-46d8-95c5-697dfd04472b.png)
 
-<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename</p>
+<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170885355-f799d6e2-f6e6-45c2-a65c-7f56a83565cd.png)
 
