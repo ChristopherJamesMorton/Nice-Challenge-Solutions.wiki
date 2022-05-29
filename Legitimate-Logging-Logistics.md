@@ -38,3 +38,8 @@
 
 ![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
+
+<p>By default Event Inspector will be set to start manually from Services so you will want to change that to automatic.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170885599-ac72927e-58f0-4b7a-aa88-77954bab7014.png)
+
