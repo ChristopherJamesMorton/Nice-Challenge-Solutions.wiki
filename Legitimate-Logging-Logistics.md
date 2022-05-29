@@ -11,3 +11,13 @@
 <li>Logs Being Forwarded from Firewall</li>
 </ol>
 
+<h3>Installing the software</h3>
+<p>Step one is installing both the Syslog Watcher and Eventlog Inspector. You can log into Domain-Controller and run the installers provided on the desktop.</p>
+
+<h4>Syslog Watcher</h4>
+<p>You can keep on the default settings for the wizard but please note that we are installing both the Syslog Manager and the Syslog Server. We will also need to include the firewall rule exclusions. Both of these options are already selected by default.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170882963-e2e83430-a093-42d0-addd-e9f1a9c9c1d4.png)
+![image](https://user-images.githubusercontent.com/94591811/170882973-91453530-faa0-437f-8db8-23b99fd71f77.png)
+
+
