@@ -81,16 +81,21 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 We will need to modify the rsyslog.conf as root and restart the rsyslog service.
 
-Log in as root:
+Log in as root:<br />
 `sudo -i`
 
-Add our Syslog Watch server to our configuration:
+Add our Syslog Watch server to our configuration:<br />
 `echo '*.* @172.16.30.55:514' >> /etc/rsyslog.conf`
 
-Restart the syslog service:
+Restart the syslog service:<br />
 `systemctl restart rsyslog`
 
 ![image](https://user-images.githubusercontent.com/94591811/170890533-a5789d1c-8e40-418d-9f18-ff22a2c11596.png)
+
+<p>You should now see the green status for fileshare.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170890571-3cd1a11e-de94-4142-913d-907170cbf345.png)
+
 
 
 
