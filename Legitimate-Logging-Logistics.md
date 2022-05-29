@@ -20,4 +20,22 @@
 ![image](https://user-images.githubusercontent.com/94591811/170882963-e2e83430-a093-42d0-addd-e9f1a9c9c1d4.png)
 ![image](https://user-images.githubusercontent.com/94591811/170882973-91453530-faa0-437f-8db8-23b99fd71f77.png)
 
+<h4>Eventlog Inspector</h4>
+<p>There are no options during the wizard but you will need to configure the Syslog IP address after you install. You can get the IP address of the Syslog Watcher by going to Settings->Networking->Show local interfaces.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170883539-4e2353be-eb23-4dfe-a5a3-a87a89864e7d.png)
+![image](https://user-images.githubusercontent.com/94591811/170883546-67cb00eb-fb9c-433c-806b-c3c2eda4c549.png)
+
+<p>We place the IP of the Syslog server into our Eventlog Inspector settings under settings->syslog (You can test to see if it is successful.)</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
+![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
+
+
+
+
+
+
+
+
 
