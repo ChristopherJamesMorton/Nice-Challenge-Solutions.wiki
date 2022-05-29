@@ -24,9 +24,10 @@
 
 ![image](https://user-images.githubusercontent.com/94591811/170885087-904dbf1a-8b3a-46d8-95c5-697dfd04472b.png)
 
-<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename.</p>
+<p>We need to set our export folder to use the desktop and save the logs using the %SOURCE_IP% tags for the subfolder and filename. We also set the UTF8 setting here.</p>
 
-![image](https://user-images.githubusercontent.com/94591811/170885355-f799d6e2-f6e6-45c2-a65c-7f56a83565cd.png)
+![image](https://user-images.githubusercontent.com/94591811/170886745-f4316e36-3b8e-4b79-ac07-17f14282ba3c.png)
+
 
 <h4>Eventlog Inspector</h4>
 <p>There are no options during the wizard but you will need to configure the Syslog IP address after you install. You can get the IP address of the Syslog Watcher by going to Settings->Networking->Show local interfaces.</p>
@@ -34,14 +35,10 @@
 ![image](https://user-images.githubusercontent.com/94591811/170883539-4e2353be-eb23-4dfe-a5a3-a87a89864e7d.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883546-67cb00eb-fb9c-433c-806b-c3c2eda4c549.png)
 
-<p>We place the IP of the Syslog server into our Eventlog Inspector settings under settings->syslog (You can test to see if it is successful). We also set the codepage to UTF8.</p>
+<p>We place the IP of the Syslog server into our Eventlog Inspector settings under settings->syslog (You can test to see if it is successful).</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
-
-Set codepage to UTF8.
-
-![image](https://user-images.githubusercontent.com/94591811/170885947-f005d9ca-cce0-4db5-8dc4-7e50afbc0e42.png)
 
 Under Setting->Syslog, we need to go to forwarding and change the setting to forward all system events to the Syslog server.
 
