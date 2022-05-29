@@ -4,14 +4,14 @@
 <p>We are told to build a centralized log server to make monitoring our network more manageable. The best way to do this would be to set up a log server on Domain-Controller and forward logs from all machines hosting critical services. We have 'Syslog Watcher' and 'Eventlog Inspector' on our Desktop on Domain-Controller. Syslog Watch needs to create folders and files on our Desktop of Domain-Controller named after the source IP and in CSV format. We are also asked to set the server IP address to its full IP address and not to its localhost alias (likely to move away from DNS dependency). We are also asked to set up log events that are 'Info' and higher from the Windows machines. We are only to request 'System' and 'Firewall' event logs for the firewall.</p>
 
 <ol>
-<li>Logs Being Forwarded from Prod-Joomla</li>
-<li>Logs Being Forwarded from Database</li>
 <li>Logs Being Forwarded from AD</li>
-<li>Logs Being Forwarded from Fileshare</li>
 <li>Logs Being Forwarded from Firewall</li>
+<li>Logs Being Forwarded from Fileshare</li>
+<li>Logs Being Forwarded from Database</li>
+<li>Logs Being Forwarded from Prod-Joomla</li>
 </ol>
 
-<h3>Installing the software</h3>
+<h3>AD</h3>
 <p>Step one is installing the Syslog Watcher and Eventlog Inspector. You can log into Domain-Controller and run the installers provided on the Desktop.</p>
 
 <h4>Syslog Watcher</h4>
@@ -61,7 +61,7 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 ![image](https://user-images.githubusercontent.com/94591811/170887760-771ee103-8710-4415-8656-35eefef7f4cc.png)
 
-<h4>Firewall</h4>
+<h3>Firewall</h3>
 
 <p>From the domain controller, use your browser to navigate to https://172.16.10.250, and use the username "admin" and the password provided. You will need to accept the security warning and click Continue to this website.</p>
 
@@ -75,7 +75,7 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 ![image](https://user-images.githubusercontent.com/94591811/170889311-98d52633-4cb2-4a12-9412-3dbcf17ae87d.png)
 
-<h4>Fileshare</h4>
+<h3>Fileshare</h3>
 
 <p>Log into the Fileshare server.</p>
 
@@ -96,7 +96,7 @@ Restart the syslog service:<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/170890571-3cd1a11e-de94-4142-913d-907170cbf345.png)
 
-<h4>Database</h4>
+<h3>Database</h3>
 
 <p>The database server already had the Event Inspector on the desktop, so we need to run the wizard as before and use the same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically.</p>
 
@@ -116,7 +116,7 @@ Restart the syslog service:<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/170891002-60d56040-bb9a-49ab-9a70-aaca0be3375b.png)
 
-<h4>Prod-Joomla</h4>
+<h3>Prod-Joomla</h3>
 
 <p>Log into the Prod-Joomla.</p>
 
@@ -136,6 +136,3 @@ Restart the syslog service:<br />
 <p>Tada! You did it. All checks should be complete.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170891182-dca5d997-b673-41fe-aca4-0b9fd100e331.png)
-
-
-
