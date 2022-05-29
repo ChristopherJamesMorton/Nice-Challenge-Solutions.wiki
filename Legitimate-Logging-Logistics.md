@@ -21,6 +21,7 @@
 ![image](https://user-images.githubusercontent.com/94591811/170882973-91453530-faa0-437f-8db8-23b99fd71f77.png)
 
 <p>Next we need to uncheck debug logs and save our settings using the green check box on the far right.</p>
+
 ![image](https://user-images.githubusercontent.com/94591811/170885087-904dbf1a-8b3a-46d8-95c5-697dfd04472b.png)
 
 
@@ -34,12 +35,3 @@
 
 ![image](https://user-images.githubusercontent.com/94591811/170883713-78bcbfcf-a33c-47a3-b915-ebd210550921.png)
 ![image](https://user-images.githubusercontent.com/94591811/170883725-8b922b41-3b40-4cdc-800b-fe0936a2c514.png)
-
-
-
-
-
-
-
-
-
