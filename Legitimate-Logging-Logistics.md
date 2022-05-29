@@ -98,9 +98,17 @@ Restart the syslog service:<br />
 
 <h4>Database</h4>
 
-The database server already had the Event Inspector on the desktop, so we just need to run the wizard as we did before and use the exact same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically. 
+<p>The database server already had the Event Inspector on the desktop, so we just need to run the wizard as we did before and use the exact same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically.</p>
+
+<p>Set the remote server to our Syslog Watcher on domain controller.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170890776-6584ed38-1690-4af4-a120-fb7c94a60ca3.png)
+
+<p>Set our logs to be forwarded.</p>
+
+![image](https://user-images.githubusercontent.com/94591811/170890942-fe5f46b9-2ba6-4149-b5e2-f1292d5b3bbf.png)
+
+<p>Start Event Inspector service.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170890792-7d140b12-b979-4ebb-82fa-cc3b21cfc974.png)
 
