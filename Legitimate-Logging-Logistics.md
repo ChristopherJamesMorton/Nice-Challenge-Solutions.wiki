@@ -63,7 +63,7 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 
 <h4>Firewall</h4>
 
-<p>From the domain controller use your browser to navigate to https://172.16.10.250, and use the username "admin" and the password provided. You will need to accept the security warning and click Continue to this website.</p>
+<p>From the domain controller, use your browser to navigate to https://172.16.10.250, and use the username "admin" and the password provided. You will need to accept the security warning and click Continue to this website.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170889060-6dedac28-6e27-4472-9297-069b4679e8cc.png)
 
@@ -74,6 +74,26 @@ Under Settings->Syslog, we need to go forward and change the setting to forward 
 <p>You should now have a green status for your firewall check.</p>
 
 ![image](https://user-images.githubusercontent.com/94591811/170889311-98d52633-4cb2-4a12-9412-3dbcf17ae87d.png)
+
+<h4>Fileshare</h4>
+
+<p>Log into the Fileshare server.</p>
+
+We will need to modify the rsyslog.conf as root and restart the rsyslog service.
+
+Log in as root:
+`sudo -i`
+
+Add our Syslog Watch server to our configuration:
+`echo '*.* @172.16.30.55:514' >> /etc/rsyslog.conf`
+
+Restart the syslog service:
+`systemctl restart rsyslog`
+
+![image](https://user-images.githubusercontent.com/94591811/170890533-a5789d1c-8e40-418d-9f18-ff22a2c11596.png)
+
+
+
 
 
 
