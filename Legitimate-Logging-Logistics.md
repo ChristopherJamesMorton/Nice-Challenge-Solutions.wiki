@@ -96,6 +96,16 @@ Restart the syslog service:<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/170890571-3cd1a11e-de94-4142-913d-907170cbf345.png)
 
+<h4>Database</h4>
+
+The database server already had the Event Inspector on the desktop, so we just need to run the wizard as we did before and use the exact same settings. Set the remote server to the domain controller, start the service, and set the service to start automatically. 
+
+![image](https://user-images.githubusercontent.com/94591811/170890776-6584ed38-1690-4af4-a120-fb7c94a60ca3.png)
+
+![image](https://user-images.githubusercontent.com/94591811/170890792-7d140b12-b979-4ebb-82fa-cc3b21cfc974.png)
+
+
+
 
 
 
