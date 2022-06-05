@@ -45,7 +45,7 @@ We have reason to believe that some of our employees have weaker than should be 
 
 ## Tools
 
-* [ajnik's script](https://raw.githubusercontent.com/ajnik/joomla-bruteforce)
+* [ajnik's script](https://github.com/ajnik/joomla-bruteforce)
 
 * [0rbz's script](https://github.com/0rbz/JoomBrute)
 
