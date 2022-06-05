@@ -178,7 +178,7 @@ Next, I had to see what ports to exploit for the AD server using Nmap.
 
 ![image](https://user-images.githubusercontent.com/94591811/172062748-b38131ac-07ea-46dc-b05b-15701a5c473d.png)
 
-Using the following site, https://securitytutorials.co.uk/brute-forcing-passwords-with-thc-hydra, I came up with the command _hydra -t 4 -f -l $USER -P rockyou.txt ssh://172.16.30.55_. As you can see port 22 is open for SSH connections. Now we can use our user list and hydra to start the attack. Of course, doing this for each user would be slow so let's reuse our loop.
+As you can see port 445 is open for SMB connections.
 
 `hydra -L users.txt -P rockyou.txt -m Both -t16 smb://172.16.30.55`
 
