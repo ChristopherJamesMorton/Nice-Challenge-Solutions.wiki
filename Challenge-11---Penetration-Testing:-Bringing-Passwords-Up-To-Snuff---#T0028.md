@@ -155,14 +155,20 @@ Huzzah!
 
 ### Active Directory Checks
 
-I'm not going to go in-depth over ldapsearch, but you can learn more about how to use the command here, https://devconnected.com/how-to-search-ldap-using-ldapsearch-examples. 
+I'm not going to go in-depth over ldapsearch, but you can learn more about how to use the command [here](https://devconnected.com/how-to-search-ldap-using-ldapsearch-examples). 
 
 **Pull our users from AD using ldapsearch**:
-I would recommend that you look at the output without the grep commands so you can see the actual ldapsearch results. grep -v ignores strings, in our case we are ignoring any string that ends with $ hence the $ for the last character of the sting, and \ to escape our regex and finally our matching $ character.
+I would recommend that you look at the output without the grep commands to see the actual ldapsearch results. 
 
 Copy your output and save it to a text file called users2.txt.
 
 `ldapsearch -x -b "dc=prettysafeelectronics,dc=io" -H ldap://172.16.30.55 -D "cn=playerone,cn=Users,dc=prettysafeelectronics,dc=io" -W "(objectclass=User)" | grep sAMAccountName | grep -v "$\$\|sshd\|sshd_server"`
+
+**ldapsearch -x -b "dc=prettysafeelectronics,dc=io" -H ldap://172.16.30.55 -D "cn-playerone,cn=Users,dc=prettysafeelectronics,dc=io" -W "(objectclass=User)"** - Our ldapsearch string to query for user accounts.<br />
+
+**grep sAMAccountName** - greping for line item sAMAccountName which is our account names<br />
+
+**grep -v "$\$\|sshd\|sshd_server"** - grep -v ignores strings. $ in regex tells grep to search matches trailing the string EXAMPLE$. You can use pipes to search multiple strings at once, so _grep "sshd\|sshd_server"_ would look for both strings sshd and sshd_server (the \ is escaping the pipe).<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/172065215-d6813bab-bf92-43e1-a377-ec7a11812952.png)
 
@@ -172,7 +178,7 @@ Next, I had to see what ports to exploit for the AD server using Nmap.
 
 ![image](https://user-images.githubusercontent.com/94591811/172062748-b38131ac-07ea-46dc-b05b-15701a5c473d.png)
 
-As you can see port 22 is open for SSH connections. Now we can use our user list and hydra to start the attack. Using the following site, https://securitytutorials.co.uk/brute-forcing-passwords-with-thc-hydra, I came up with the command _hydra -t 4 -f -l $USER -P rockyou.txt ssh://172.16.30.55_. Of course, doing this for each user would be slow so let's just reuse our loop.
+Using the following site, https://securitytutorials.co.uk/brute-forcing-passwords-with-thc-hydra, I came up with the command _hydra -t 4 -f -l $USER -P rockyou.txt ssh://172.16.30.55_. As you can see port 22 is open for SSH connections. Now we can use our user list and hydra to start the attack. Of course, doing this for each user would be slow so let's reuse our loop.
 
 Run our command in a loop using our user list:
 
