@@ -79,8 +79,6 @@ You won't be able to use hydra due to Joomla's security token. You can read more
 
 Basically, we want to copy the file to our home directory otherwise we will get permission errors. Then we will run the program in a bash loop that reads our user file line by line and feeds each user to the python script (script the scripts!).
 
-Concan
-
 **Concatenate all the wordlists on the system**:<br />
 
 `cat /usr/share/wordlists/wordlist.txt /usr/share/wordlists/rockyou.txt /usr/share/wordlists/fasttrack.txt >> ~/mega_wordlists.txt`
