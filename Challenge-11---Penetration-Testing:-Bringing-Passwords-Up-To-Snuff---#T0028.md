@@ -168,7 +168,7 @@ Copy your output and save it to a text file called users2.txt.
 
 **grep sAMAccountName** - greping for line item sAMAccountName which is our account names<br />
 
-**grep -v "$\$\|sshd\|sshd_server"** - grep -v ignores strings. $ in regex tells grep to search matches trailing the string EXAMPLE$. You can use pipes to search multiple strings at once, so _grep "sshd\|sshd_server"_ would look for both strings sshd and sshd_server (the \ is escaping the pipe).<br />
+**grep -v "$\\$\|sshd\|sshd_server"** - grep -v ignores strings. $ in regex tells grep to search matches trailing the string EXAMPLE$. You can use pipes to search multiple strings at once, so _grep "sshd\|sshd_server"_ would look for both strings sshd and sshd_server (the \ is escaping the pipe).<br />
 
 ![image](https://user-images.githubusercontent.com/94591811/172065215-d6813bab-bf92-43e1-a377-ec7a11812952.png)
 
