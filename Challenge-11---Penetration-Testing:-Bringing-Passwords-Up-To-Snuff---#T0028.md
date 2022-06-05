@@ -87,7 +87,7 @@ Basically, we want to copy the file to our home directory otherwise we will get 
 
 `wget https://raw.githubusercontent.com/ajnik/joomla-bruteforce/master/joomla-brute.py`
 
-![image](https://user-images.githubusercontent.com/94591811/172029807-4461dcff-a102-44fb-a0c3-2f8fd68d918d.png)
+![image](https://user-images.githubusercontent.com/94591811/172035955-239d93cc-83e6-4524-86e6-2edde166f1e0.png)
 
 **Bash loop + our python script**:<br />
 The formatting is a bit different when stringing oneliners together due to the need of terminating each line with semicolons. I have drawn up an [example](https://github.com/ChristopherJamesMorton/Nice-Challenge-Solutions/blob/main/bash_loop_example.bash) of what it would look like as an actual bash script, which is more readable.<br />
