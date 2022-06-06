@@ -184,6 +184,11 @@ As you can see port 445 is open for SMB connections.
 
 ![image](https://user-images.githubusercontent.com/94591811/172075508-d3ea2e99-d49b-4fb3-becc-8db809650842.png)
 
+Tada!
+
+![image](https://user-images.githubusercontent.com/94591811/172076975-fe9d79ca-895d-4d34-b2f1-d3bdd6b69939.png)
+
+
 
 
 
